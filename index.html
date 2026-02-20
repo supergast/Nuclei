@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuclei | Cloud & AI Consulting & Innovation Labs</title>
+  <meta name="description" content="Nuclei helps companies move to the cloud, adopt AI, and build smarter tools for day‑to‑day work through Cloud Consulting, AI Consulting, and Nuclei Labs." />
+  <style>
+    :root {
+      --color-orange: #FF7A00;
+      --color-blue:   #0A2A5E;
+      --color-white:  #FFFFFF;
+      --color-gray:   #F5F7FA;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--color-white);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--color-orange);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      background-color: var(--color-orange);
+      color: var(--color-white);
+      border-radius: 4px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background-color: #e06600;
+    }
+
+    header {
+      background-color: var(--color-blue);
+      color: var(--color-white);
+      padding: 1.5rem 0;
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 0.9rem;
+    }
+
+    nav a {
+      color: var(--color-white);
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    main {
+      padding: 0;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    section.bg-gray {
+      background-color: var(--color-gray);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      color: var(--color-blue);
+      margin-top: 0;
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      font-size: 1.1rem;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 8px;
+    }
+
+    /* Animation helpers */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .card:nth-child(1) { transition-delay: 0.1s; }
+    .card:nth-child(2) { transition-delay: 0.2s; }
+    .card:nth-child(3) { transition-delay: 0.3s; }
+
+    .card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card-icon {
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card-icon img {
+      width: 60px;
+      height: 60px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .card p {
+      margin-bottom: 1rem;
+    }
+
+    .cta {
+      background-color: var(--color-blue);
+      color: var(--color-white);
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: var(--color-white);
+    }
+
+    .cta p {
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    footer {
+      background-color: #000;
+      color: var(--color-white);
+      padding: 2rem 0;
+      text-align: center;
+    }
+
+    footer a {
+      color: var(--color-orange);
+      margin: 0 0.75rem;
+    }
+
+    @media (max-width: 768px) {
+      header .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 1rem;
+      }
+
+      nav a {
+        margin: 0 0.75rem;
+      }
+
+      section {
+        padding: 3rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div>
+      <h1>Nuclei</h1>
+      <p>Cloud & AI Consulting | Innovation Labs</p>
+    </div>
+    <nav>
+      <a href="#cloud">Cloud Consulting</a>
+      <a href="#ai">AI Consulting</a>
+      <a href="#labs">Nuclei Labs</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero section -->
+  <section class="bg-gray fade-up">
+    <div class="container hero">
+      <h2>Helping companies move to the cloud and work smarter with AI</h2>
+      <p>
+        Nuclei provides cloud migration, AI adoption, and custom tools that make day‑to‑day work easier for teams and employees.
+      </p>
+      <a href="#contact" class="btn">Get in touch</a>
+
+      <!-- Hero image -->
+      <div style="margin-top: 3rem;">
+        <img src="images/hero-team.jpg" alt="Nuclei team helping companies move to the cloud and adopt AI" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments overview -->
+  <section>
+    <div class="container">
+      <h2 class="fade-up">What we do</h2>
+      <div class="cards">
+        <!-- Cloud Consulting -->
+        <article class="card" id="cloud">
+          <div class="card-icon">
+            <img src="images/cloud-icon.svg" alt="Cloud Consulting icon" width="60" height="60" />
+          </div>
+          <h3>Cloud Consulting</h3>
+          <p>
+            Cloud Consulting helps companies move to the cloud in a secure, scalable, and cost‑effective way. We analyze your current IT landscape, design a tailored cloud strategy, and guide you through migration so your systems are future‑proof and aligned with your business goals.
+          </p>
+          <p>
+            Our services include cloud strategy and roadmap (public, private, or hybrid cloud), cloud migration planning and execution, architecture design for performance, security, and compliance, cost optimization and monitoring, and training and support for your IT and operations teams.
+          </p>
+          <p>
+            Whether you want to modernize legacy systems, improve resilience, or prepare for growth, our Cloud Consulting team ensures your cloud environment is reliable, secure, and easy to manage.
+          </p>
+          <a href="#contact" class="btn">Learn more</a>
+        </article>
+
+        <!-- AI Consulting -->
+        <article class="card" id="ai">
+          <div class="card-icon">
+            <img src="images/ai-icon.svg" alt="AI Consulting icon" width="60" height="60" />
+          </div>
+          <h3>AI Consulting</h3>
+          <p>
+            AI Consulting helps companies and their employees adopt AI in a practical, responsible way. We don’t just talk about technology—we show teams how to use AI tools to make their daily work faster, easier, and more productive.
+          </p>
+          <p>
+            Our approach includes assessing where AI can add the most value in your workflows, identifying and prioritizing concrete use cases (e.g., document processing, reporting, customer support), guiding the selection and integration of AI tools into existing systems, and providing hands‑on training so employees feel confident using AI in their roles.
+          </p>
+          <p>
+            With our AI Consulting services, organizations move from AI experimentation to real, measurable impact across teams and departments.
+          </p>
+          <a href="#contact" class="btn">Learn more</a>
+        </article>
+
+        <!-- Nuclei Labs -->
+        <article class="card" id="labs">
+          <div class="card-icon">
+            <img src="images/labs-icon.svg" alt="Nuclei Labs icon" width="60" height="60" />
+          </div>
+          <h3>Nuclei Labs</h3>
+          <p>
+            Nuclei Labs is our innovation department focused on building new tools that make day‑to‑day work easier. We combine cloud, automation, and AI to create lightweight, practical solutions that remove repetitive tasks and streamline collaboration.
+          </p>
+          <p>
+            In Nuclei Labs, we design and build internal tools tailored to your team’s workflows, create dashboards and reporting tools that turn data into clear insights, develop AI‑powered assistants for specific processes (e.g., document handling, triage, notifications), and run pilot projects to test new ideas before scaling them company‑wide.
+          </p>
+          <p>
+            Nuclei Labs turns “wouldn’t it be nice if…” into working prototypes and production‑ready tools that genuinely save time and reduce friction in daily work.
+          </p>
+          <a href="#contact" class="btn">Learn more</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA section -->
+  <section class="cta fade-up">
+    <div class="container">
+      <h2>Ready to move to the cloud or adopt AI?</h2>
+      <p>
+        Book a free consultation with Nuclei and see how we can help your team work smarter.
+      </p>
+      <a href="#contact" class="btn" style="background-color: var(--color-white); color: var(--color-blue);">Schedule a call</a>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contact" class="fade-up">
+    <div class="container">
+      <h2 style="text-align: center;">Get in touch</h2>
+      <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem;">
+        Whether you need help moving to the cloud, adopting AI, or building new tools, we’re happy to talk.
+      </p>
+
+      <form style="max-width: 600px; margin: 0 auto;">
+        <div style="margin-bottom: 1rem;">
+          <label for="name" style="display: block; margin-bottom: 0.5rem;">Name</label>
+          <input type="text" id="name" name="name" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px;" required />
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <label for="email" style="display: block; margin-bottom: 0.5rem;">Email</label>
+          <input type="email" id="email" name="email" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px;" required />
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <label for="service" style="display: block; margin-bottom: 0.5rem;">Service</label>
+          <select id="service" name="service" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px;">
+            <option value="cloud">Cloud Consulting</option>
+            <option value="ai">AI Consulting</option>
+            <option value="labs">Nuclei Labs</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <label for="message" style="display: block; margin-bottom: 0.5rem;">Message</label>
+          <textarea id="message" name="message" rows="5" style="width: 100%; padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px;" required></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%;">Send message</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Nuclei. All rights reserved.</p>
+    <p>
+      <a href="#contact">Contact</a>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  // Simple scroll‑based animation for cards and fade‑up sections
+  document.addEventListener("DOMContentLoaded", () => {
+    const fadeUps = document.querySelectorAll(".fade-up");
+    const cards   = document.querySelectorAll(".card");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    fadeUps.forEach((el) => {
+      observer.observe(el);
+    });
+    cards.forEach((el) => {
+      observer.observe(el);
+    });
+  });
+</script>
+
+</body>
+</html>
